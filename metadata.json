@@ -1,0 +1,8 @@
+{
+  "name": "Rookie Perfume",
+  "description": "Authentic Middle Eastern fragrances and luxury decants in Bangladesh. Fragrance that always speaks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
